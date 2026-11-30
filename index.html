@@ -1,214 +1,246 @@
-
-<!DOCTYPE html>ttt
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-
+    <title>Adem Oumer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body id="top">
-
-    
-    <header>
-        <h1>my personal portfolio</h1>
-        <p>Software Engineering Student | Aspiring AI Engineer </p>
+    <header class="site-header">
+        
+        <div class="nav-container">
+          
+           <nav class="navbar">
+         <a href="#home">Home</a>
+         <a href="#about">About</a>
+         <a href="#projects">Projects</a>
+         <a href="#skills">Skills</a>
+         <a href="#progress">Progress</a>
+         <a href="#contact">Contact</a>
+          
+         
+        </nav>
+        </div>
     </header>
 
-    
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About Me</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+    <main>
+        <section id="home" class="hero section-container">
+            <div class="hero-content">
+                
+                <h1>Hi, I'm <span>Adem Oumer</span></h1>
+                <p>
+                   I am a Software Engineering student passionate about programming, problem-solving, and exploring technology. Here, I showcase my projects, skills, and learning journey as I work toward becoming a skilled software developer and AI engineer.
+                    
+                </p>
+            
+            
+                <div class="hero-links">
+                    <a class="button button-primary" href="#projects">Explore My Project</a>
+                    <a class="button button-outline" href="#contact">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-photo-wrap">
+                <img src="profile.jpg" alt="My profile picture" class="hero-photo">
+                <div class="photo-caption">Curiosity • Ambition • Consistency</div>
+            </div>
+        </section>
+
+        <section id="about" class="section-container section-card">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-layout">
+                
+                <div class="about-text">
+                    <p>
+                        Hello! Welcome to my personal portfolio website.
+                        I am a third-year Software Engineering student
+                        with an interest in programming, problem-solving,
+                        and artificial intelligence. I enjoy learning how
+                        software is developed and how technology can be
+                        used to solve real-world problems.
+                    </p>
+                    <p>
+                        I am currently developing my skills in HTML and CSS
+                        for web development and have some knowledge about C++
+                        and Java object-oriented programming. As a beginner
+                        in web development, I am building my knowledge step
+                        by step through practice and personal projects.
+                    </p>
+                    <p>
+                        My ambition is to become a skilled software developer
+                        and AI engineer. I hope to create useful applications
+                        that address real-world challenges and continue
+                        improving my technical skills as I learn.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="section-container">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2>Skills</h2>
+            </div>
+            <div class="skill-grid">
+                <article class="skill-card">
+                    <span class="skill-icon">⌨️</span>
+                    <h3>C++</h3>
+                    <p>Beginning my programming knowledge and experience with C++.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-icon">☕️</span>
+                    <h3>Java & OOP</h3>
+                    <p>Developing my understanding of programming and object-oriented concepts.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-icon">⌘</span>
+                    <h3>HTML & CSS</h3>
+                    <p>Learning the fundamentals of web development and building my personal portfolio website.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section-container section-card">
         
-    </nav>
-
-   
-   
-
-<section id="home" class="home">
-
-    <h2>Welcome to My Portfolio</h2>
-
-    <p>
-        Hello! Welcome to my personal portfolio website.
-        I am Adem Oumer, a third-year Software Engineering
-        student interested in programming, problem-solving,
-        and artificial intelligence.
-    </p>
-
-    <p>
-        I am currently learning web development with HTML
-        and CSS, as well as object-oriented programming
-        with Java.
-    </p>
-
-    <p>
-        My goal is to become a skilled software developer
-        and AI engineer and build useful applications
-        that solve real-world problems.
-    </p>
-
-</section>
- 
-
-<section id="about" class="about">
-
-    <h2>About Me</h2>
-
-    <img src="profile.jpg"
-         alt="My profile picture"
-         width="150"
-         height="150">
-
-    <p>
-        I am a third-year Software Engineering student
-        with an interest in programming, problem-solving,
-        and artificial intelligence. I enjoy learning how
-        software is developed and how technology can be
-        used to solve real-world problems.
-    </p>
-
-    <p>
-        I am currently developing my skills in HTML and CSS
-        for web development and  have some knowledge about c++ and Java 
-        object-oriented programming. As a beginner in web
-        development, I am building my knowledge step by
-        step through practice and personal projects.
-    </p>
-
-    <p>
-        My ambition is to become a skilled software developer
-        and AI engineer. I hope to create useful applications
-        that address real-world challenges and continue
-        improving my technical skills as I learn.
-    </p>
-
-    <a href="#top">Back to Top</a>
-
-</section>
-
-
-<section id="projects" class="projects">
-
+            <!-- Projects Section -->
+<section id="projects">
+    <p class="eyebrow">WHAT I've been experiencing and building</p>
     <h2>My Projects</h2>
 
-    <p>
-        This section presents the projects I am working on
-        as I develop my programming and software
-        development skills.
-    </p>
+    <div class="projects-container">
 
-    <table>
-        <tr>
-            <th>No.</th>
-            <th>Project Name</th>
-            <th>Technology</th>
-            <th>Description</th>
-        </tr>
+        <!-- Java Project -->
+        <div class="project-card">
+            <h3>ATM Transaction and Simulation System</h3>
+            <p class="project-language">Java | Object-Oriented Programming</p>
 
-        <tr>
-            <td>1</td>
-            <td>Personal Portfolio Website</td>
-            <td>HTML, CSS</td>
-            <td>
-                A personal website to introduce myself and
-                present my skills, interests, and projects.
-            </td>
-        </tr>
-    </table>
+            <p>
+                A Java assignment project that simulates an ATM system
+                and basic banking transactions. This project helped me
+                practice Java programming and apply object-oriented
+                programming concepts.
+            </p>
+        </div>
+
+        <!-- C++ Project -->
+        <div class="project-card">
+    <h3>Library Management System</h3>
+    <p class="project-language">C++</p>
 
     <p>
-        I will add more projects as I gain experience
-        and develop my programming skills.
+        A C++ assignment project developed to simulate a library
+        management system. This project helped me practice
+        programming fundamentals, problem-solving, and managing
+        library-related information using C++.
     </p>
+</div>
 
-    <a href="#top">Back to Top</a>
+        <!-- Personal Portfolio -->
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p class="project-language">HTML | CSS</p>
 
+            <p>
+                A personal website created to introduce myself,
+                showcase my skills and projects, and share my
+                learning journey in software engineering.
+            </p>
+        </div>
+
+    </div>
 </section>
-<section id="progress" class="progress">
+              
+            <p class="project-note">
+                I will add more projects as I gain experience
+                and develop my programming skills.
+            </p>
+        </section>
+        <section id="progress" class="section-container">
+            <div class="section-heading">
+                <p class="eyebrow">LEARNING STEP BY STEP</p>
+                <h2>My Learning Journey</h2>
+            </div>
+            <p class="section-intro">
+                My journey in Software Engineering is a continuous
+                process of learning, practicing, and improving my
+                technical skills. I believe that consistent practice
+                helps me become a better programmer.
+            </p>
+            <div class="journey-list">
+                <article class="journey-item">
+                    <span class="journey-dot"></span>
+                    <div>
+                        <h3>C++ Programming</h3>
+                        <p>Beginning my programming knowledge and experience with C++.</p>
+                    </div>
+                </article>
+                <article class="journey-item">
+                    <span class="journey-dot"></span>
+                    <div>
+                        <h3>Java and Object-Oriented Programming</h3>
+                        <p>Developing my understanding of programming, especially object-oriented concepts and how to solve and implement code for real-world problems with Java.</p>
+                    </div>
+                </article>
+                <article class="journey-item">
+                    <span class="journey-dot"></span>
+                    <div>
+                        <h3>HTML and CSS</h3>
+                        <p>Learning the fundamentals of web development and building my personal portfolio website.</p>
+                    </div>
+                </article>
+                <article class="journey-item">
+                    <span class="journey-dot"></span>
+                    <div>
+                        <h3>Future Goal: AI Engineering</h3>
+                        <p>Working toward my ambition of becoming a software developer and AI engineer.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <h2>My Learning Journey</h2>
-
-    <p>
-        My journey in Software Engineering is a continuous
-        process of learning, practicing, and improving my
-        technical skills. I believe that consistent practice
-        helps me become a better programmer.
-    </p>
-
-     <h3>C++ Programming</h3>
-    <p>
-       beginning  my programming knowledge and experience
-        with C++.
-    </p>
-    
-    <h3>Java and Object-Oriented Programming</h3>
-    <p>
-        Developing my understanding of programming specially object related and how can we solve and implement the code for real world problem with
-        Java and object-oriented concepts.
-    </p>
-
-    <h3>HTML and CSS</h3>
-    <p>
-        Learning the fundamentals of web development and
-        building my personal portfolio website.
-    </p>
-
-    <h3>Future Goal: AI Engineering</h3>
-    <p>
-        Working toward my ambition of becoming a software
-        developer and AI engineer.
-    </p>
-
-    <a href="#top">Back to Top</a>
-
-</section>
- 
-<section id="contact" class="contact">
-
-    <h2>Contact Me</h2>
-
-    <p>
-        I welcome opportunities to connect with other
-        students, share ideas, and learn more about
-        software development and artificial intelligence.
-    </p>
-
-    <p>
-        Email:
-        <a href="ademoumer18@gmail.com">
-            my email
-        </a>
-    </p>
-
-    <p>
-        GitHub:
-        <a href="https://github.com/ademnovadeve">
-        my github
-        </a>
-    </p>
-
-    <p>
-        Phone: 0983546801
-    </p>
-   <p>my telecgram account:<a href="https://t.me/adaquant">click here</a></p>
-    
-    <a href="#top">Back to Top</a></p> 
-
-
-</section>
+        <section id="contact" class="section-container section-card contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+            <p>
+                I welcome opportunities to connect with other
+                students, share ideas, and learn more about
+                software development and artificial intelligence.
+            </p>
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:ademoumer18@gmail.com">
+                    <span>✉️</span>
+                    <strong>Email</strong>
+                    <small>Send me an email</small>
+                </a>
+                <a class="contact-card" href="https://github.com/ademnovadeve" target="_blank" rel="noopener">
+                    <span>⌘</span>
+                    <strong>GitHub</strong>
+                    <small>View my GitHub</small>
+                </a>
+                <a class="contact-card" href="https://t.me/adaquant" target="_blank" rel="noopener">
+                    <span>➤</span>
+                    <strong>Telegram</strong>
+                    <small>Connect on Telegram</small>
+                </a>
+                <div class="contact-card">
+                    <span>☎️</span>
+                    <strong>Phone</strong>
+                    <small>0983546801</small>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-
-        <p>build with curiosity ,ambition and consistency</p>
+        <p>build with curiosity, ambition and consistency</p>
         <p>@2026amu all rights reserved</p>
-        
     </footer>
 
+    <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>
